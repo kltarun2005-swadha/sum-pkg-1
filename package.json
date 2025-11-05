@@ -1,0 +1,22 @@
+{
+  "name": "sum-pkg-1",
+  "version": "1.0.0",
+  "description": "sum",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kltarun2005-swadha/sum-pkg-1.git"
+  },
+  "keywords": [
+    "sum"
+  ],
+  "author": "tarunkl",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kltarun2005-swadha/sum-pkg-1/issues"
+  },
+  "homepage": "https://github.com/kltarun2005-swadha/sum-pkg-1#readme"
+}
